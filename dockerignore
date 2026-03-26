@@ -6,3 +6,4 @@ histories/
 .git
 *.md
 *.html
+*.log
